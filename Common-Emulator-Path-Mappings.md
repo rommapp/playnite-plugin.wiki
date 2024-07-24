@@ -9,7 +9,6 @@ Here are some emulator path mappings for common platform-emulator combinations.
 | DuckStation| Default                | Sony PlayStation                 |
 | Flycast    | Default                | Sega Dreamcast                   |
 | PCSX2      | 64bit SSE4 QT          | Sony PlayStation 2               |
-| PCSX2      | 64bit SSE4 QT          | Sony PlayStation 2               |
 | PPSSPP     | 64bit                  | Sony PlayStation Portable        |
 | RetroArch  | Beetle Saturn          | Sega Saturn                      |
 | RetroArch  | Genesis Plus GX        | Sega CD                          |
